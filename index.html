@@ -1,33 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+    <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curadas — Cuidando de quem você ama, dentro de casa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script defer src="include.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Curadas">
-        <img src="images/logo2.png" alt="Curadas">
-      </a>
-      <nav class="site-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#funcionamento">Como funciona</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#cuidadoras">Cuidadoras</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <div class="header-actions">
-        <a class="btn btn-outline" href="tel:14998864686">Ligar agora</a>
-        <a class="btn btn-whatsapp" href="https://wa.me/5514998864686" target="_blank" rel="noreferrer noopener">WhatsApp</a>
-      </div>
-    </div>
-  </header>
+  <div data-include="header"></div>
 
   <main id="top">
     <section class="hero">
@@ -209,16 +193,6 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <img src="images/logo2.png" alt="Curadas">
-      <nav aria-label="Rodapé">
-        <a href="#sobre">Sobre</a>
-        <a href="#funcionamento">Como funciona</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
-  </footer>
+  <div data-include="footer"></div>
 </body>
 </html>
